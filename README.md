@@ -87,8 +87,6 @@ hushbell/
 ├── config.py            # every tunable setting in one place
 ├── diagnose.py          # tests each internet step, no mic or LLM needed
 ├── requirements.txt
-├── assets/
-│   └── hushbell.svg     # animated README banner
 ├── agent/
 │   ├── llm.py           # turn loop, fast path, tool-call parsing, speech streaming
 │   ├── model.py         # transformers backend (swap this file to change runtime)
