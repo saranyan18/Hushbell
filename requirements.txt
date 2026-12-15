@@ -1,0 +1,9 @@
+transformers>=4.51,<5
+accelerate
+kokoro
+sounddevice
+numpy
+requests
+ddgs
+trafilatura
+bitsandbytes   # 4-bit model, needed on 8 GB GPUs (QUANT = "auto")
